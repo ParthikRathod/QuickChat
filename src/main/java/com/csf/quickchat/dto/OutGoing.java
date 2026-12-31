@@ -1,0 +1,27 @@
+package com.csf.quickchat.dto;
+
+import java.io.OutputStream;
+
+public class OutGoing {
+
+    private String recipient;
+    private String body;
+
+    public OutGoing() {}
+
+    public String getRecipient() {
+        return recipient;
+    }
+
+    public void setRecipient(String recipient) {
+        this.recipient = recipient;
+    }
+
+    public String getBody() {
+        return body;
+    }
+
+    public void setBody(String body) {
+        this.body = body;
+    }
+}
